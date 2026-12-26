@@ -243,7 +243,7 @@ footer nav a{color:var(--cobalt);display:inline-flex;align-items:center;min-heig
     $('lines').innerHTML=L.map(x=>'<li>'+x+'</li>').join('');
     $('lines').querySelectorAll('[data-src]').forEach(a=>a.addEventListener('click',()=>{$('src').open=true;}));
 
-    $('note').textContent=R.all?'sleep is when the studying gets saved.':"tonight's sleep is tomorrow's memory.";
+    $('note').textContent=R.all?'sleep helps save what you studied.':"tonight's sleep is tomorrow's memory.";
 
     // the one line people paste into comments (no link on purpose: comments with links get held)
     if(R.all) scoreLine=`Rhino's sleep debt calculator: all-nighter, basically buzzed by ${buzz}`+(R.awakeAtExam!=null?`, ${hrs(R.awakeAtExam)} h awake at my ${fmtS(R.exam)} exam`:'')+' 🦏';
@@ -287,7 +287,7 @@ footer nav a{color:var(--cobalt);display:inline-flex;align-items:center;min-heig
     }
     if(R.awakeAtExam!=null) lines.push([`Awake at your ${fmtS(R.exam)} exam`,hrs(R.awakeAtExam)+' h']);
     return {kicker:'Sleep debt calculator',lines,totalLabel:'Your 7-day sleep debt',big:hrs(week),unit:'h',sub,meter:null,
-      note:R.all?'sleep is when the studying gets saved.':"tonight's sleep is tomorrow's memory.",
+      note:R.all?'sleep helps save what you studied.':"tonight's sleep is tomorrow's memory.",
       fine:week>0?'Paying it back is slow: in one lab study, about 1 hour short took 4 days of extra sleep to recover (Kitamura et al. 2016).':''};
   }});
 
